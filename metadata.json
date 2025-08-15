@@ -1,0 +1,8 @@
+{
+  "name": "TaskTrail",
+  "description": "A platform to connect skilled workers like electricians and plumbers with customers for residential and industrial jobs. This app facilitates user registration, worker profiles, customer profiles, and finding services.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
